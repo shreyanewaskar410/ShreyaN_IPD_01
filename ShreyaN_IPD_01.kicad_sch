@@ -7199,6 +7199,19 @@
 		)
 		(uuid "4a7d7a15-3b23-4eb7-9a23-30b697e71410")
 	)
+	(label "SHREYA NEWASKAR"
+		(at 196.85 179.07 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 0 0 145 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "70f06df5-c16c-4ee9-aba8-96896d00eecc")
+	)
 	(label "POWER SUPPLY SECTION"
 		(at 205.74 27.94 180)
 		(effects
@@ -7221,6 +7234,19 @@
 			(justify right bottom)
 		)
 		(uuid "96958b25-d081-4c53-a02f-7bd00905f245")
+	)
+	(label "Atmel Atmega328p"
+		(at 205.74 190.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 0 0 126 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "9b537447-8120-4d65-bfce-af935300f47d")
 	)
 	(label "Stepper Motor Driver"
 		(at 142.24 177.8 180)
@@ -8052,7 +8078,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-16_W7.62mm"
+		(property "Footprint" "Package_DIP:DIP-18_W7.62mm"
 			(at 115.57 171.45 0)
 			(effects
 				(font
@@ -9016,7 +9042,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "Connector_Phoenix_GMSTB:PhoenixContact_GMSTBV_2,5_6-GF-7,62_1x06_P7.62mm_Vertical_ThreadedFlange_MountHole"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-6-3.5-H_1x06_P3.50mm_Horizontal"
 			(at 200.66 109.22 0)
 			(effects
 				(font
@@ -9744,7 +9770,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "Connector_Phoenix_GMSTB:PhoenixContact_GMSTBV_2,5_2-GF-7,62_1x02_P7.62mm_Vertical_ThreadedFlange_MountHole"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-2-3.5-H_1x02_P3.50mm_Horizontal"
 			(at 261.62 111.76 0)
 			(effects
 				(font
@@ -10384,7 +10410,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "Connector_Phoenix_GMSTB:PhoenixContact_GMSTBV_2,5_2-GF-7,62_1x02_P7.62mm_Vertical_ThreadedFlange_MountHole"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-2-3.5-H_1x02_P3.50mm_Horizontal"
 			(at 261.62 96.52 0)
 			(effects
 				(font
